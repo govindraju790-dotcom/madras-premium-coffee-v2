@@ -199,7 +199,31 @@ transition:.4s;
 transform:translateY(-8px);
 
 }
+  
+.gallery{
 
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:25px;
+
+}
+
+.gallery img{
+
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+transition:.4s;
+
+}
+
+.gallery img:hover{
+
+transform:scale(1.05);
+
+}
 </style>
 
 </head>
@@ -470,3 +494,4 @@ rich aroma and unforgettable taste.
 
 <a class="btn"
 href="https://maps.app.goo.gl/rtnVjxy
+  
