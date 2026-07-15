@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience authentic, premium coffee at Madras Premium Coffee. Serving exceptional pure filter coffee since 2016 in Kakinada.">
+    <title>Madras Premium Coffee | Pure Filter Coffee</title>
+    
+    <!-- Open Graph Tags for WhatsApp Preview -->
+    <meta property="og:title" content="Madras Premium Coffee | Pure Filter Coffee">
+    <meta property="og:description" content="Experience authentic, premium coffee. Serving exceptional pure filter coffee since 2016 in Kakinada.">
+    <meta property="og:image" content="https://govindraju790-dotcom.github.io/madras-premium-coffee/images/logo.png.jpeg">
+    <meta property="og:url" content="https://govindraju790-dotcom.github.io/madras-premium-coffee/">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 5. Premium Loader Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <i class="fas fa-coffee loader-icon"></i>
+            <h2>Madras Premium Coffee</h2>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="images/logo.png.jpeg" alt="Madras Premium Coffee Logo">
+                <span><span class="logo-red">Madras</span> <span class="logo-black">Premium Coffee</span></span>
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#branches" class="nav-link">Branches</a>
+                <a href="#franchise" class="nav-link-btn">Franchise Desk</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 1. Full-screen Hero Banner + Steam Animation -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="status-badge closed" id="liveStatus">
+                <span class="status-dot"></span> <span id="statusText">Checking Status...</span>
+            </div>
+            <h1 class="hero-title animate-up">PURE FILTER COFFEE <br><span class="text-red">SINCE 2016</span></h1>
+            <p class="hero-subtitle animate-up delay-1">Taste the rich tradition of authentic, aromatic brews made with premium master dedication.</p>
+            <div class="hero-buttons animate-up delay-2">
+                <a href="#menu" class="btn btn-primary">View Full Menu</a>
+                <a href="#branches" class="btn btn-secondary">Find Nearest Hub</a>
+            </div>
+        </div>
+        
+        <!-- Interactive Steam Engine Overlay -->
+        <div class="steam-container">
+            <div class="steam-line"></div>
+            <div class="steam-line"></div>
+            <div class="steam-line"></div>
+            <div class="steam-line"></div>
+        </div>
+    </section>
+
+    <!-- 2. About Us & Real Shop Photo -->
+    <section id="about" class="about-section section-padding">
+        <div class="container grid-2">
+            <div class="about-img-container reveal">
+                <img src="images/about.png.jpg" alt="Madras Premium Coffee Inside Look" class="about-img">
+                <div class="experience-badge glassmorphism">
+                    <h3>10+</h3>
+                    <p>Years of Legacy</p>
+                </div>
+            </div>
+            <div class="about-text reveal">
+                <span class="section-subtitle">Our Authenticity</span>
+                <h2 class="section-title">A Decade of Brewing Happiness</h2>
+                <p>For over 10 years, Madras Premium Coffee has been serving absolute perfect blends to thousands of traditional coffee lovers daily. We focus on providing high-quality, deeply refreshing experiences in every cup.</p>
+                <p>From early morning operational energy at 5:30 AM to late evening relaxation, our consistency sets us apart as a premium trusted brand.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h4 class="text-red">2+</h4>
+                        <p>Active Outlets</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4 class="text-red">100%</h4>
+                        <p>Pure Quality</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Premium Menu Cards with Images & Hover Effects -->
+    <section id="menu" class="menu-section section-padding">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-subtitle">Fresh Selection</span>
+                <h2 class="section-title">Madras Premium Menu</h2>
+            </div>
+            
+            <div class="menu-tabs reveal">
+                <button class="tab-btn active" data-filter="all">All Items</button>
+                <button class="tab-btn" data-filter="coffee-tea">Coffee & Tea</button>
+                <button class="tab-btn" data-filter="sodas-snacks">Sodas & Snacks</button>
+            </div>
+
+            <div class="menu-cards-grid margin-top-md">
+                <!-- Card 1 -->
+                <div class="menu-card glassmorphism reveal" data-category="coffee-tea">
+                    <div class="card-img-box">
+                        <img src="images/gallery1.jpg.jpg" alt="Filter Coffee">
+                        <span class="card-badge">Signature</span>
+                    </div>
+                    <div class="card-details">
+                        <h3>Filter Coffee</h3>
+                        <div class="card-pricing">
+                            <span class="price-lbl">Small: <strong>₹25</strong></span>
+                            <span class="price-lbl">Big: <strong>₹35</strong></span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="menu-card glassmorphism reveal" data-category="coffee-tea">
+                    <div class="card-img-box">
+                        <img src="images/gallery2.jpg.jpg" alt="Cold Coffee">
+                    </div>
+                    <div class="card-details">
+                        <h3>Cold Coffee</h3>
+                        <div class="card-pricing">
+                            <span class="price-lbl">Small: <strong>₹70</strong></span>
+                            <span class="price-lbl">Big: <strong>₹80</strong></span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="menu-card glassmorphism reveal" data-category="coffee-tea">
+                    <div class="card-img-box">
+                        <img src="images/gallery1.jpg.jpg" alt="Masala Tea">
+                    </div>
+                    <div class="card-details">
+                        <h3>Masala Tea</h3>
+                        <div class="card-pricing">
+                            <span class="price-lbl">Small: <strong>₹25</strong></span>
+                            <span class="price-lbl">Big: <strong>₹35</strong></span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="menu-card glassmorphism reveal" data-category="sodas-snacks">
+                    <div class="card-img-box">
+                        <img src="images/about.png.jpg" alt="Onion Samosa">
+                    </div>
+                    <div class="card-details">
+                        <h3>Onion Samosa</h3>
+                        <div class="card-pricing">
+                            <span class="price-lbl">Price: <strong>₹10</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Embedded Google Reviews Section -->
+    <section id="reviews" class="reviews-section section-padding">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Patrons Say</h2>
+            </div>
+            <div class="grid-3 margin-top-md">
+                <div class="review-box glassmorphism reveal">
+                    <div class="rev-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"The finest authentic filter coffee you can find in Kakinada. The morning aroma here is elite, absolute top level taste and design!"</p>
+                    <h4>- Rajesh Kumar</h4>
+                </div>
+                <div class="review-box glassmorphism reveal">
+                    <div class="rev-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"My daily morning stop near Eat Street. The Masala Tea is masterfully spiced and uniform premium taste is maintained every day."</p>
+                    <h4>- Divya Sri</h4>
+                </div>
+                <div class="review-box glassmorphism reveal">
+                    <div class="rev-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Extraordinary premium coffee standards. Real pure quality decoction used. Excellent hygiene and fast prompt customer service metrics."</p>
+                    <h4>- Satish Verma</h4>
+                </div>
+            </div>
+            <div class="text-center margin-top-sm reveal">
+                <a href="https://maps.app.goo.gl/kgXUrHxk8e6vSWbu7?g_st=ac" target="_blank" rel="noopener" class="btn btn-secondary">Write a Google Review</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Google Map Embed Built-in Display Grid -->
+    <section id="branches" class="branches-section section-padding">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-subtitle">Locations</span>
+                <h2 class="section-title">Our Live Map Outlets</h2>
+            </div>
+            <div class="grid-2 margin-top-md">
+                <!-- Hub 1 -->
+                <div class="branch-card glassmorphism reveal">
+                    <div class="branch-info">
+                        <span class="branch-tag">Main Branch</span>
+                        <h3>Eat Street, Kakinada</h3>
+                        <p><i class="fas fa-clock text-red"></i> 5:30 AM – 9:30 PM</p>
+                        <a href="https://maps.app.goo.gl/kgXUrHxk8e6vSWbu7?g_st=ac" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Get Directions</a>
+                    </div>
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3815.8208472483563!2d82.2388339!3d16.983327!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3829006b5ad105%3A0x6bde35b1d5d105be!2sMadras%20Premium%20Coffee!5e0!3m2!1sen!2sin!4v1720000000000!5m2!1sen!2sin" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <!-- Hub 2 -->
+                <div class="branch-card glassmorphism reveal">
+                    <div class="branch-info">
+                        <span class="branch-tag">Campus Side</span>
+                        <h3>JNTU Back Side, Kakinada</h3>
+                        <p><i class="fas fa-clock text-red"></i> 5:30 AM – 9:30 PM</p>
+                        <a href="https://maps.app.goo.gl/UF961xAvTYaS7sTY6?g_st=ac" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Get Directions</a>
+                    </div>
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3815.356247738245!2d82.2404!3d17.0062!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a382847ffffffaf%3A0x33b1e39a349b1ff3!2sJNTUK%20Kakinada!5e0!3m2!1sen!2sin!4v1710000000001!5m2!1sen!2sin" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Franchise Panel Options -->
+    <section id="franchise" class="franchise-section section-padding">
+        <div class="container grid-2">
+            <div class="contact-panel glassmorphism reveal">
+                <span class="section-subtitle">Support</span>
+                <h2 class="section-title">Customer Care</h2>
+                <div class="info-list margin-top-sm">
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt bg-red"></i>
+                        <div>
+                            <h4>Store Hotline</h4>
+                            <p><a href="tel:+919505814700">+91 9505814700</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="franchise-panel glassmorphism reveal">
+                <span class="section-subtitle">Expansion</span>
+                <h2 class="section-title">Franchise Inquiry</h2>
+                <div class="info-list margin-top-sm">
+                    <div class="info-item">
+                        <i class="fas fa-briefcase bg-red"></i>
+                        <div>
+                            <h4>Franchise Desk</h4>
+                            <p><a href="tel:+917989933510">+91 79899 33510</a></p>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://wa.me/917989933510?text=I%20am%20interested%20in%20Madras%20Premium%20Coffee%20Franchise" target="_blank" rel="noopener" class="btn btn-primary margin-top-sm text-center">Contact via WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Visitor Counter Box Layout -->
+    <div class="visitor-counter-wrapper text-center reveal">
+        <div class="counter-box glassmorphism">
+            <i class="fas fa-users counter-icon"></i>
+            <div class="counter-text">
+                <span class="counter-title">Total Premium Visitors</span>
+                <span id="trueCounterDisplay" style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--primary-red); font-weight: 700; letter-spacing: 2px;">1,624</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Advanced Complete Footer Structure -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3 class="text-red">Madras Premium Coffee</h3>
+                <p>Perfecting premium traditional roasts and modern coffee culture experiences since 2016.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/919505814700" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#branches">Outlets</a></li>
+                </ul>
+            </div>
+            <div class="footer-hubs">
+                <h4>Our Outlets</h4>
+                <p>• Eat Street, Kakinada</p>
+                <p>• JNTU Back Side, Kakinada</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Madras Premium Coffee. All Rights Reserved. Pure Taste, Elite Quality.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Strategic Action Triggers -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919505814700?text=Hi%20Madras%20Premium%20Coffee" class="float-btn whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:+919505814700" class="float-btn call-float" aria-label="Call"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+  </html>
+  
